@@ -1,0 +1,104 @@
+{
+  "missing_query": {
+    "hits": [],
+    "query": "xylophoricquartz"
+  },
+  "mount_status": {
+    "mounts": [
+      {
+        "imageId": "skills",
+        "source": "local",
+        "stateRoot": "sha256-cc7f38a411d593dacdd3342ef2674079a3509d76867fdaebf9964d5b105f9e6a",
+        "status": "ready"
+      }
+    ]
+  },
+  "mount_verify": {
+    "results": [
+      {
+        "byteSha256": "ef903a91c31aeb6215077568b3e4099c9b81773968a8bd4eecee550e8bcbc365",
+        "commitDigest": "sha256-2b88b80ec9132b2a525482eafa0f293252d76a7db4298c18f1273fd8bfb70455",
+        "imageId": "skills",
+        "stateRoot": "sha256-cc7f38a411d593dacdd3342ef2674079a3509d76867fdaebf9964d5b105f9e6a",
+        "valid": true
+      }
+    ]
+  },
+  "queries": {
+    "comparability-review": {
+      "hit": {
+        "end": 1220,
+        "excerpt": "source: skills/comparability-review/SKILL.md\nlocator: lines 5-12\n\n# Comparability review — identical ratios can hide different evidence\n\nAlways compare the opportunity definition, window, eligibility rules and completeness before interpreting a difference or equality of observed completion. Two groups with 3 complete and 1 incomplete documented records both have an observed ratio of 3/4. If the first has no unknown completions, its completion proportion among known eligible opportunities is exactly 3/4. If the second has 4 additional unknown completions, documentation coverage is 1/2 and its possible completion proportion is 3/8 through 7/8.\n\nDo not rank the groups by underlying completion from the observed ratio alone. If documentation and eligibility differ, flag this explicitly; request the missing records or report the uncertainty. A comparison is descriptive, not evidence that one service causes better performance.\n\nKeep a reproducible ledger and cite the rule card used. A verified Knolo receipt establishes integrity and replay of a retrieval from a pinned image. A receipt is not an independent guarantee of the result, input accuracy or statistical claim. Test the actual calculation separately.",
+        "imageId": "skills",
+        "kind": "chunk",
+        "match": "all",
+        "objectId": "sha256-350764a8bfb539f46c2a68b4bf3df4ca7c1c8ef0507728b533c2e151462d2bb2",
+        "planRoot": "sha256-24d13925977b0a0aff83ada4de32464cadabe5a77d47f2cbacb24dd4c0892c4a",
+        "receiptId": "qr_95aca87b4a084ad38317f730",
+        "resultRoot": "sha256-904e3727570f0de4e4b3e9b0b88ff5374c77e3650cbe1015f61ac495006d54db",
+        "start": 0,
+        "stateRoot": "sha256-cc7f38a411d593dacdd3342ef2674079a3509d76867fdaebf9964d5b105f9e6a"
+      },
+      "query": "\"comparability review\" \"identical ratios\"",
+      "read": {
+        "content": "source: skills/comparability-review/SKILL.md\nlocator: lines 5-12\n\n# Comparability review — identical ratios can hide different evidence\n\nAlways compare the opportunity definition, window, eligibility rules and completeness before interpreting a difference or equality of observed completion. Two groups with 3 complete and 1 incomplete documented records both have an observed ratio of 3/4. If the first has no unknown completions, its completion proportion among known eligible opportunities is exactly 3/4. If the second has 4 additional unknown completions, documentation coverage is 1/2 and its possible completion proportion is 3/8 through 7/8.\n\nDo not rank the groups by underlying completion from the observed ratio alone. If documentation and eligibility differ, flag this explicitly; request the missing records or report the uncertainty. A comparison is descriptive, not evidence that one service causes better performance.\n\nKeep a reproducible ledger and cite the rule card used. A verified Knolo receipt establishes integrity and replay of a retrieval from a pinned image. A receipt is not an independent guarantee of the result, input accuracy or statistical claim. Test the actual calculation separately.",
+        "end": 1220,
+        "imageId": "skills",
+        "kind": "chunk",
+        "objectId": "sha256-350764a8bfb539f46c2a68b4bf3df4ca7c1c8ef0507728b533c2e151462d2bb2",
+        "start": 0,
+        "stateRoot": "sha256-cc7f38a411d593dacdd3342ef2674079a3509d76867fdaebf9964d5b105f9e6a"
+      }
+    },
+    "completion-bounds": {
+      "hit": {
+        "end": 1075,
+        "excerpt": "source: skills/completion-bounds/SKILL.md\nlocator: lines 5-12\n\n# Completion bounds — label the conditional metric\n\nLet E count known eligible opportunities. Their completion states give S (documented complete), F (documented incomplete), and U (unknown completion). Check E = S + F + U.\n\nThe observed completion ratio S/(S+F) is conditional on documented completion status. It is undefined when S+F=0. The documentation coverage is (S+F)/E. Among known eligible opportunities, the lowest possible completion proportion is S/E and the highest is (S+U)/E if unknown outcomes can be either complete or incomplete. Both endpoints are undefined when E=0. These are deterministic missing-outcome bounds, not statistical confidence intervals, model estimates, or causal effects.\n\nDo not report S/E alone as the confirmed underlying completion rate when U>0: it is the documented-complete fraction, also the lower bound under those assumptions. Do not treat the upper endpoint as a prediction. Show S, F, U, E beside the proportions. Unknown eligibility remains outside this bound.",
+        "imageId": "skills",
+        "kind": "chunk",
+        "match": "all",
+        "objectId": "sha256-1576ace7146295f6c26be752e56023ca6adcc1dc1481cccc89a68855a1a2b698",
+        "planRoot": "sha256-46c6ffe2dcadb24637af44287665c85e7c4084c1cd8471cc1c7c03a12f16a547",
+        "receiptId": "qr_0e72f176975a4f56944edaac",
+        "resultRoot": "sha256-fe9da72077cb11a3e6f3544bc6bea9291997a296bb598e930ff3716844258217",
+        "start": 0,
+        "stateRoot": "sha256-cc7f38a411d593dacdd3342ef2674079a3509d76867fdaebf9964d5b105f9e6a"
+      },
+      "query": "\"completion bounds\" \"documentation coverage\"",
+      "read": {
+        "content": "source: skills/completion-bounds/SKILL.md\nlocator: lines 5-12\n\n# Completion bounds — label the conditional metric\n\nLet E count known eligible opportunities. Their completion states give S (documented complete), F (documented incomplete), and U (unknown completion). Check E = S + F + U.\n\nThe observed completion ratio S/(S+F) is conditional on documented completion status. It is undefined when S+F=0. The documentation coverage is (S+F)/E. Among known eligible opportunities, the lowest possible completion proportion is S/E and the highest is (S+U)/E if unknown outcomes can be either complete or incomplete. Both endpoints are undefined when E=0. These are deterministic missing-outcome bounds, not statistical confidence intervals, model estimates, or causal effects.\n\nDo not report S/E alone as the confirmed underlying completion rate when U>0: it is the documented-complete fraction, also the lower bound under those assumptions. Do not treat the upper endpoint as a prediction. Show S, F, U, E beside the proportions. Unknown eligibility remains outside this bound.",
+        "end": 1075,
+        "imageId": "skills",
+        "kind": "chunk",
+        "objectId": "sha256-1576ace7146295f6c26be752e56023ca6adcc1dc1481cccc89a68855a1a2b698",
+        "start": 0,
+        "stateRoot": "sha256-cc7f38a411d593dacdd3342ef2674079a3509d76867fdaebf9964d5b105f9e6a"
+      }
+    },
+    "eligibility-gate": {
+      "hit": {
+        "end": 1240,
+        "excerpt": "source: skills/eligibility-gate/SKILL.md\nlocator: lines 5-12\n\n# Eligibility gate — classify before counting\n\nOne row is one uniquely identified opportunity to perform a specified service or process. Confirm that the observation window and the opportunity definition agree across groups. Never silently remove duplicate opportunity identifiers: the export must be corrected or reconciled first. A count of rows is not automatically a count of distinct people.\n\nUse two separate fields. Eligibility is eligible, ineligible, or unknown. Completion is complete, incomplete, unknown, or not_applicable. Known ineligible opportunities must be not_applicable. Known eligible opportunities cannot be not_applicable. Unknown eligibility must not be treated as either eligible or ineligible, even if a completion observation exists. A blank or unrecognized state fails validation; unknown is explicit.\n\nThe reported denominator is the number of *known eligible* opportunities, not all rows. Keep unknown eligibility as a separately reported count with its recorded completion states; do not infer eligibility from completion. Report known ineligible opportunities separately. An explicit incomplete outcome is not the same as an unobserved outcome.",
+        "imageId": "skills",
+        "kind": "chunk",
+        "match": "all",
+        "objectId": "sha256-c154aee57d74c776b1f328274f4632d34f2630a6ffc87b96046dab58b6832ef9",
+        "planRoot": "sha256-9d1630a2a098cd6c528a65a4ac0ada268d6e8df666f03efc1a39b5f655605a27",
+        "receiptId": "qr_ac4c5e09a9774cd99695886c",
+        "resultRoot": "sha256-0f4baf49c503ac4db0656c14ac3c209143eb45f2406b7c7af6687e3520102177",
+        "start": 0,
+        "stateRoot": "sha256-cc7f38a411d593dacdd3342ef2674079a3509d76867fdaebf9964d5b105f9e6a"
+      },
+      "query": "\"eligibility gate\" \"unknown eligibility\"",
+      "read": {
+        "content": "source: skills/eligibility-gate/SKILL.md\nlocator: lines 5-12\n\n# Eligibility gate — classify before counting\n\nOne row is one uniquely identified opportunity to perform a specified service or process. Confirm that the observation window and the opportunity definition agree across groups. Never silently remove duplicate opportunity identifiers: the export must be corrected or reconciled first. A count of rows is not automatically a count of distinct people.\n\nUse two separate fields. Eligibility is eligible, ineligible, or unknown. Completion is complete, incomplete, unknown, or not_applicable. Known ineligible opportunities must be not_applicable. Known eligible opportunities cannot be not_applicable. Unknown eligibility must not be treated as either eligible or ineligible, even if a completion observation exists. A blank or unrecognized state fails validation; unknown is explicit.\n\nThe reported denominator is the number of *known eligible* opportunities, not all rows. Keep unknown eligibility as a separately reported count with its recorded completion states; do not infer eligibility from completion. Report known ineligible opportunities separately. An explicit incomplete outcome is not the same as an unobserved outcome.",
+        "end": 1240,
+        "imageId": "skills",
+        "kind": "chunk",
+        "objectId": "sha256-c154aee57d74c776b1f328274f4632d34f2630a6ffc87b96046dab58b6832ef9",
+        "start": 0,
+        "stateRoot": "sha256-cc7f38a411d593dacdd3342ef2674079a3509d76867fdaebf9964d5b105f9e6a"
+      }
+    }
+  }
+}

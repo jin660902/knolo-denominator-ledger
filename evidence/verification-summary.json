@@ -1,0 +1,16 @@
+{
+  "image_verification": {
+    "commitDigest": "sha256-2b88b80ec9132b2a525482eafa0f293252d76a7db4298c18f1273fd8bfb70455",
+    "format": "v5-knowledge-image",
+    "stateRoot": "sha256-cc7f38a411d593dacdd3342ef2674079a3509d76867fdaebf9964d5b105f9e6a",
+    "verified": true,
+    "version": 5
+  },
+  "negative_controls": {
+    "changed_image_rejected": 1,
+    "changed_receipt_pin_rejected": 1,
+    "tampered_image_citation_refused": 1,
+    "tampered_image_citation_stdout_empty": true
+  },
+  "receipt_replays": 3
+}
