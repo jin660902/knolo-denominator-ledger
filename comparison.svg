@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title description">
+<title id="title">The same 75% observed completion can conceal different uncertainty</title>
+<desc id="description">Two fictional service audits have the same three of four observed completion ratio. North has documentation for four out of four known eligible opportunities and bounds of exactly 75%. South has documentation for four of eight known eligible opportunities and bounds of 37.5 to 87.5%. Unknown eligibility is excluded and reported separately.</desc>
+<rect width="960" height="420" rx="20" fill="#10202c"/>
+<g font-family="Arial, sans-serif" fill="#F3F6F2">
+<text x="48" y="49" font-size="26" font-weight="bold">Same observed ratio. Different evidence.</text>
+<text x="48" y="76" font-size="15" fill="#B6C9CE">Known eligible opportunities only · fully synthetic example</text>
+<rect x="48" y="108" width="412" height="260" rx="14" fill="#1B3341"/>
+<rect x="500" y="108" width="412" height="260" rx="14" fill="#1B3341"/>
+<text x="72" y="140" font-size="18" font-weight="bold">NORTH · 4 eligible</text>
+<text x="524" y="140" font-size="18" font-weight="bold">SOUTH · 8 eligible</text>
+<text x="72" y="183" font-size="37" font-weight="bold" fill="#74E0B5">75%</text>
+<text x="524" y="183" font-size="37" font-weight="bold" fill="#74E0B5">75%</text>
+<text x="178" y="181" font-size="15" fill="#B6C9CE">observed · 3/4</text>
+<text x="630" y="181" font-size="15" fill="#B6C9CE">observed · 3/4</text>
+<text x="72" y="214" font-size="15">Documentation coverage: 4/4</text>
+<text x="524" y="214" font-size="15">Documentation coverage: 4/8</text>
+<g stroke="#4B6978" stroke-width="8" stroke-linecap="round">
+<path d="M72 252 H436"/><path d="M524 252 H888"/>
+</g>
+<circle cx="345" cy="252" r="9" fill="#74E0B5" stroke="#10202c" stroke-width="2"/>
+<path d="M660.5 252 H842.5" stroke="#F6BA72" stroke-width="10" stroke-linecap="round"/>
+<circle cx="797" cy="252" r="7" fill="#74E0B5" stroke="#10202c" stroke-width="2"/>
+<g font-size="13" fill="#B6C9CE">
+<text x="72" y="275">0%</text><text x="421" y="275">100%</text>
+<text x="524" y="275">0%</text><text x="873" y="275">100%</text>
+</g>
+<text x="72" y="308" font-size="20" font-weight="bold" fill="#74E0B5">75%–75%</text>
+<text x="524" y="308" font-size="20" font-weight="bold" fill="#F6BA72">37.5%–87.5%</text>
+<text x="72" y="334" font-size="14" fill="#B6C9CE">Possible completion; no unknown outcomes</text>
+<text x="524" y="334" font-size="14" fill="#B6C9CE">Possible completion; 4 unknown outcomes</text>
+<text x="48" y="397" font-size="14" fill="#B6C9CE">Deterministic missing-outcome bounds, not confidence intervals. Unknown eligibility is reported separately.</text>
+</g></svg>
