@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "ledger_sha256": "db87d5eb03166ed1c387ef77072ff84270c935191ac67becc93e3e2a2cd95bff",
+  "groups": {
+    "North": {
+      "opportunity_definition_id": "demo.service-opportunity.v1",
+      "eligibility_rule_id": "demo.eligibility.v1",
+      "completion_rule_id": "demo.completion.v1",
+      "window_start": "2026-01-01",
+      "window_end_exclusive": "2026-02-01"
+    },
+    "South": {
+      "opportunity_definition_id": "demo.service-opportunity.v1",
+      "eligibility_rule_id": "demo.eligibility.v1",
+      "completion_rule_id": "demo.completion.v1",
+      "window_start": "2026-01-01",
+      "window_end_exclusive": "2026-03-01"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "blocked_reasons": [
+    "window_end_exclusive"
+  ],
+  "comparison": null,
+  "declaration_differences": [
+    {
+      "field": "window_end_exclusive",
+      "left": "2026-02-01",
+      "right": "2026-03-01"
+    }
+  ],
+  "ledger_sha256": "db87d5eb03166ed1c387ef77072ff84270c935191ac67becc93e3e2a2cd95bff",
+  "left": "North",
+  "right": "South",
+  "rule_card": "comparability-review",
+  "scope": "Checks declared identifier and date equality, plus metadata binding to the exact ledger bytes. Matching declarations do not prove truthful source definitions, actual data comparability, underlying equal completion, a quality ranking, or causality. Unknown documentation or eligibility remains subject to separate descriptive bounds and human review. This report is not a Knolo receipt.",
+  "status": "BLOCKED_INCOMPATIBLE_CONTEXT",
+  "version": 1
+}
